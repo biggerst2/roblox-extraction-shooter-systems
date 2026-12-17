@@ -1,0 +1,9 @@
+tests/out/
+doors_glass/tests/out/
+calibration_report.txt
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+.env*
+__pycache__/
